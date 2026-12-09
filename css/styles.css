@@ -10,5 +10,23 @@
     font-weight: bolder;
     font-size: 50px;
     padding: 20px;
-    text-decoration: underline;
+}
+
+.subheader,
+#title {
+  text-decoration: underline;
+  text-decoration-color: black;
+  color: saddlebrown;
+}
+
+.index-links {
+    border-style: dotted;
+    margin-top: 20px;
+}
+
+.mashedpotatoes,
+.grilledcheese,
+.tacos {
+    margin: 20px;
+    padding: 10px;
 }
