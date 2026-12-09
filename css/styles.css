@@ -5,7 +5,7 @@
 }
 
 /* Index Styling */
-#title {
+.title {
     text-align: center;
     font-weight: bolder;
     font-size: 50px;
@@ -13,13 +13,14 @@
 }
 
 .subheader,
-#title {
+.title {
   text-decoration: underline;
   text-decoration-color: black;
   color: saddlebrown;
 }
 
-.index-links {
+.recipe-links,
+.indexlink {
     border-style: dotted;
     margin-top: 20px;
 }
@@ -29,4 +30,20 @@
 .tacos {
     margin: 20px;
     padding: 10px;
+}
+
+/* Mashed Potatoes Styling */
+.title.mashedpotatoes {
+    margin-bottom: 0px;
+}
+.indexlink {
+    text-align: center;
+    width: 100px;
+    margin: 0 auto;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+    margin-top: 20px;
 }
