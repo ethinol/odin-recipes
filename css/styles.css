@@ -1,4 +1,14 @@
 * {
     box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: beige;
 }
 
+/* Index Styling */
+#title {
+    text-align: center;
+    font-weight: bolder;
+    font-size: 50px;
+    padding: 20px;
+    text-decoration: underline;
+}
