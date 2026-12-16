@@ -23,6 +23,7 @@
 .indexlink {
     border-style: dotted;
     margin-top: 20px;
+    width: 700px;
 }
 
 .mashedpotatoes,
@@ -32,11 +33,12 @@
     padding: 10px;
 }
 
-/* Mashed Potatoes Styling */
-.title.mashedpotatoes {
+.title.mashedpotatoes,
+.title.grilledcheese,
+.title.tacos {
     margin-bottom: 0px;
 }
-.indexlink {
+.indexlink{
     text-align: center;
     width: 100px;
     margin: 0 auto;
